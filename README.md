@@ -1,2 +1,26 @@
-# autonomous-car-course
-Software development course for intelligent autonomous vehicles - algorithms, sensors, and AI integration.
+
+# Lane Detection Pipeline 🚗
+
+## מה הפרויקט עושה?
+מערכת לזיהוי נתיבי נסיעה בוידאו של נסיעה בכביש מהיר.
+הקוד מעבד כל פריים בוידאו ומסמן את קווי הנתיב בירוק.
+
+## טכנולוגיות
+- Python
+- OpenCV
+
+## שלבי העיבוד (Pipeline)
+1. המרה לגווני אפור (Grayscale)
+2. הפחתת רעש (Gaussian Blur)
+3. זיהוי קצוות (Canny Edge Detection)
+4. חיתוך אזור הכביש (Region of Interest)
+5. זיהוי קווים (Hough Transform)
+6. איחוד לשני קווים נקיים (Averaging)
+
+## איך מריצים?
+1. פתח את הקובץ ב-Google Colab
+2. הרץ את התאים לפי הסדר
+3. הוידאו המעובד יורד אוטומטית בסוף
+
+## תוצאה
+וידאו מקורי + קווים ירוקים המסמנים את נתיב הנסיעה.
